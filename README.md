@@ -32,3 +32,24 @@ A complete, 100% exact-replay-verified structural audit of **ALL 1,000 scored pu
 - **Verified `LB 125,260` Showcase Notebook:** [Santa 2026 | Verified Open Frontier | LB 125,260](https://www.kaggle.com/code/sefacicek46/santa-2026-verified-open-frontier-lb-125-260)
 - **Programs & C++20 Engine (`12.3K+` downloads):** [sefacicek46/santa-2026-hyperwalk-programs-127988](https://www.kaggle.com/datasets/sefacicek46/santa-2026-hyperwalk-programs-127988)
 - **551 Verified Alternative Lineages Pool:** [sefacicek46/santa-2026-verified-excess0-lineages-pool](https://www.kaggle.com/datasets/sefacicek46/santa-2026-verified-excess0-lineages-pool)
+
+# Data Visualization Using R
+
+## Project Overview
+This project demonstrates data cleaning and visualization using R programming.
+
+## Tools Used
+- R Programming
+- RStudio
+
+## Project Activities
+1. Data Importing
+2. Data Cleaning
+3. Bar Chart Visualization
+4. Pie Chart Visualization
+
+## Output
+The project includes bar chart and pie chart visualizations.
+
+## Conclusion
+This project helps understand data analysis and graphical representation using R.
